@@ -17,24 +17,8 @@ Adds six back-slot fire-support designators to Phantom Brigade:
 
 Select the strike center first, then select a second point for the approach direction.
 
-The designators are player-only equipment. They can appear as rare back-slot rewards or be manufactured after unlocking them.
-
-Compatible with Phantom Brigade 2.2.2.
+Player-only equipment, available as rare back-slot rewards or through manufacturing after unlocking. Compatible with Phantom Brigade 2.2.2.
 
 ## Installation
 
 Download the latest release and extract `airstrike-caller` to `%LOCALAPPDATA%\PhantomBrigade\Mods`.
-
-## Building
-
-Requires a .NET SDK and the managed assemblies from an installed copy of Phantom Brigade:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\source\build.ps1 -ManagedPath "<game>\PhantomBrigade_Data\Managed"
-```
-
-Output: `build/AirstrikeCaller.dll`
-
-## License
-
-[MIT](LICENSE)

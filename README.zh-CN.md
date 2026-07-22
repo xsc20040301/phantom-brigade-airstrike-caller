@@ -17,24 +17,8 @@
 
 第一点确定打击中心，第二点确定进场方向。
 
-呼叫器目前仅供玩家使用，可作为稀有背包奖励获得，也可在解锁后制作。
-
-兼容 Phantom Brigade 2.2.2。
+仅供玩家使用，可作为稀有背包奖励获得，也可在解锁后制作。兼容 Phantom Brigade 2.2.2。
 
 ## 安装
 
 下载最新 Release，将 `airstrike-caller` 解压到 `%LOCALAPPDATA%\PhantomBrigade\Mods`。
-
-## 构建
-
-需要 .NET SDK，以及已安装游戏的托管程序集：
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\source\build.ps1 -ManagedPath "<游戏目录>\PhantomBrigade_Data\Managed"
-```
-
-输出：`build/AirstrikeCaller.dll`
-
-## 许可证
-
-[MIT](LICENSE)
