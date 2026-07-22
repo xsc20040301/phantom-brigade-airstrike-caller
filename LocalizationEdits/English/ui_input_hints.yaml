@@ -1,0 +1,4 @@
+edits:
+  ac_airstrike_direction_cancel: Reselect strike center
+  ac_airstrike_direction_confirm: Set heading endpoint
+  ac_airstrike_direction_target_mode: "Heading endpoint: unit / ground"

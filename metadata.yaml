@@ -1,0 +1,45 @@
+priority: 0
+colorHue: 0.08
+id: Codex.AirstrikeCaller
+ver: 0.5.9
+url: 
+includesConfigOverrides: true
+includesConfigEdits: false
+includesConfigTrees: false
+includesLibraries: true
+includesTextures: false
+includesLocalizationEdits: true
+includesLocalizations: false
+includesAssetBundles: false
+gameVersion2Compatible: true
+gameVersionMin: 2.2.2
+gameVersionMax: 2.2.2
+name: 空袭与场外火力呼叫器 / Airstrike & Fire Support Designators
+desc: |-
+  中文
+
+  为背包槽加入六种火力支援呼叫器：
+
+  • 12 发机炮扫射
+  • 12 发线列导弹空袭
+  • 6 发广域导弹空袭
+  • 8 发高空导弹空袭
+  • 10 发宽线场外炮击
+  • 10 发密集场外炮击
+
+  目前仅供玩家部队使用，敌方单位不会装备。
+  仅可作为稀有背包奖励获得。
+
+  English
+
+  Adds six fire-support designators for the back equipment slot:
+
+  • 12-round cannon strafe
+  • 12-missile line strike
+  • 6-missile wide strike
+  • 8-missile high-altitude strike
+  • 10-round wide off-map barrage
+  • 10-round tight off-map barrage
+
+  Currently exclusive to the player's brigade; enemy units will not equip them.
+  Available only as rare back-slot equipment rewards.

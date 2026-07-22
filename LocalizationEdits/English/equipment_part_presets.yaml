@@ -1,0 +1,13 @@
+edits:
+  ac_back_support_airstrike_caller_01__name: AS-C12 Cannon Strafe Designator
+  ac_back_support_airstrike_caller_01__text: Backpack-mounted airstrike target designator. Provides allied aircraft with a strafe center and heading for a 12-round cannon attack. The first point sets the strike center; the second sets the attack direction.
+  ac_back_support_airstrike_caller_ml_01__name: AS-M12 Line Missile Designator
+  ac_back_support_airstrike_caller_ml_01__text: Backpack-mounted airstrike target designator. Calls allied aircraft to launch 12 missiles along the designated heading, creating a long line of fire. The first point sets the strike center; the second sets the attack direction.
+  ac_back_support_airstrike_caller_ml_02__name: AS-M6 Wide Missile Designator
+  ac_back_support_airstrike_caller_ml_02__text: Backpack-mounted airstrike target designator. Calls allied aircraft to launch six widely dispersed missiles over the designated area. The first point sets the strike center; the second sets the attack direction.
+  ac_back_support_airstrike_caller_ml_hg_01__name: AS-H8 High-Altitude Missile Designator
+  ac_back_support_airstrike_caller_ml_hg_01__text: Backpack-mounted high-altitude airstrike target designator. Calls allied aircraft to launch eight missiles along the designated heading in a tight line. The first point sets the strike center; the second sets the attack direction.
+  ac_back_support_airstrike_caller_standalone_cannon_01__name: FS-L10 Wide Field Barrage Designator
+  ac_back_support_airstrike_caller_standalone_cannon_01__text: Backpack-mounted off-map fire support target designator. Calls ten widely spaced cannon rounds along the designated direction, creating a long line of fire. The first point sets the strike center; the second sets the attack direction.
+  ac_back_support_airstrike_caller_standalone_cannon_02__name: FS-C10 Tight Field Barrage Designator
+  ac_back_support_airstrike_caller_standalone_cannon_02__text: Backpack-mounted off-map fire support target designator. Calls ten tightly grouped cannon rounds over the designated area. The first point sets the strike center; the second sets the attack direction.

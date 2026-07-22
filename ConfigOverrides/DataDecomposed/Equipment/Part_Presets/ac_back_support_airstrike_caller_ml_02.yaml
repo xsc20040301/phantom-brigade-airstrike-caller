@@ -1,0 +1,28 @@
+hidden: false
+parents:
+- key: back_root
+livery: 
+ratingRange: 
+comment: 
+textName:
+  split: true
+textDesc:
+  split: true
+textNameFromRating: 
+textDescFromRating: 
+sockets: 
+tags:
+- back_drop_boss
+- part_ml
+workshopInfo: 
+genSteps:
+- !AddHardpoints
+  subsystemsInitial:
+  - ac_back_support_airstrike_caller_ml_02
+  pickRandom: false
+  hardpointsTargeted:
+  - internal_main_equipment
+  priority: 0
+  comment:
+    comment: Installs the AS-M6 wide missile airstrike designator.
+  checks: 

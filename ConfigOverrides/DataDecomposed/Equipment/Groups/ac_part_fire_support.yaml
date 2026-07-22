@@ -1,0 +1,16 @@
+priority: 0
+type: category
+icon: s_icon_l32_role_custom10
+iconSmall: 
+visibleInName: true
+visibleInDesc: false
+visibleAsPerk: false
+visibleInFilters: true
+parts: true
+subsystems: false
+tagsPartPreset:
+  back: true
+tagsSubsystem:
+  category_support: true
+  ac_category_fire_support: true
+hardpointSubsystem: 

@@ -1,0 +1,26 @@
+workshop:
+  publishedID: 3765832330
+  visibility: Public
+  textFromMetadataVersion: true
+  textFromMetadataMain: true
+  title:
+  description:
+  internalData:
+  changes:
+  tags:
+  - Combat
+  - Equipment
+  - Gameplay
+  - PB 2.0
+  texPreviewUpload: true
+configEdits:
+textEdits:
+  languages: {}
+assetBundles:
+libraryDLLs:
+  files:
+  - enabled: true
+    relative: true
+    path: build/AirstrikeCaller.dll
+extraFiles:
+

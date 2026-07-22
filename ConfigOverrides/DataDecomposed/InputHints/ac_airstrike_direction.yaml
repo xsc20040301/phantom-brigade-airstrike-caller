@@ -1,0 +1,53 @@
+horizontal: true
+extended: false
+lines:
+- visibility: All
+  actions:
+  - action: global_cancel
+    newline: false
+  mode: LocReused
+  text: 
+  textSector: ui_input_hints
+  textKey: ac_airstrike_direction_cancel
+- visibility: Controller
+  actions:
+  - action: global_confirm
+    newline: false
+  mode: LocReused
+  text: 
+  textSector: ui_input_hints
+  textKey: ac_airstrike_direction_confirm
+- visibility: KeyboardMouse
+  actions:
+  - action: global_mouse_primary
+    newline: false
+  mode: LocReused
+  text: 
+  textSector: ui_input_hints
+  textKey: ac_airstrike_direction_confirm
+- visibility: Controller
+  actions:
+  - action: global_gamepad_x
+    newline: false
+  mode: LocReused
+  text: 
+  textSector: ui_input_hints
+  textKey: ac_airstrike_direction_target_mode
+- visibility: KeyboardMouse
+  actions:
+  - action: combat_toggle_targeting
+    newline: false
+  mode: LocReused
+  text: 
+  textSector: ui_input_hints
+  textKey: ac_airstrike_direction_target_mode
+- visibility: All
+  actions:
+  - action: global_direction_down
+    newline: false
+  - action: global_direction_up
+    newline: false
+  mode: LocUnique
+  text: 
+  textSector: 
+  textKey: 

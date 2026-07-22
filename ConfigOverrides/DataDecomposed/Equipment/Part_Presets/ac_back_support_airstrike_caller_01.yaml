@@ -1,0 +1,27 @@
+hidden: false
+parents:
+- key: back_root
+livery: 
+ratingRange: 
+comment: 
+textName:
+  split: true
+textDesc:
+  split: true
+textNameFromRating: 
+textDescFromRating: 
+sockets: 
+tags:
+- back_drop_boss
+workshopInfo: 
+genSteps:
+- !AddHardpoints
+  subsystemsInitial:
+  - ac_back_support_airstrike_caller_01
+  pickRandom: false
+  hardpointsTargeted:
+  - internal_main_equipment
+  priority: 0
+  comment:
+    comment: Installs the AS-1 airstrike designator subsystem.
+  checks: 

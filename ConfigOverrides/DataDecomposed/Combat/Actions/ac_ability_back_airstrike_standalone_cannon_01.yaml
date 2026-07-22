@@ -1,0 +1,95 @@
+dataUI:
+  icon: s_icon_l32_role_custom10
+  color:
+    r: 0.3
+    g: 0.9
+    b: 0.75
+    a: 1
+  colorOverride:
+    r: 0.05
+    g: 0.65
+    b: 0.5
+    a: 1
+  sortingPriority: 415
+  hidden: false
+  irreversible: false
+  heating: true
+  offensive: true
+  modes:
+    Targeting_Units: {}
+    Targeting_Locations: {}
+dataCore:
+  locking: false
+  trackType: Secondary
+  paintingType: Targeting
+  heatType: DataConstant
+  durationType: Equipment
+  duration: 1
+  durationUnitStat: 
+  durationPilotStat: 
+  heatChange: 0
+  secondaryDirection: false
+  instantEffect: false
+  targetWithoutStandardChecks: false
+  targetWithoutPart: false
+  eventsOnCreation: 
+  eventsOnModification: 
+  eventsOnStart: 
+  eventsOnEnd: 
+  eventsOnDispose: 
+  functionsOnTargetCheck: 
+  functionsOnValidation:
+  - !AirstrikeCaller.CombatValidateAirstrikeOutdoor {}
+  functionsOnValidationBase: 
+  functionsOnCreation:
+  - !AirstrikeCaller.CombatActionCreateDirectionalStrike
+    blueprintKey: ac_standalone_cannon_01
+    strikePartKey: ac_wpn_vhc_airstrike_cannon_01
+    centerOffset: 27
+  functionsOnModification: 
+  functionsOnStart: 
+  functionsOnUpdate: 
+  functionsOnEnd: 
+  functionsOnDispose:
+  - !AirstrikeCaller.CombatActionRemoveDirectionalStrike {}
+  check: 
+  unitCheck:
+    exportCountToMemory: 
+    exportEntitiesToBlackboard: 
+    tags: 
+    name: 
+    faction: 
+    state: 
+    actionPlanned: 
+    locationOccupied: 
+    locationOccupiedUnlinked: 
+    relativeTransform: 
+    blueprints: 
+    classes:
+      mech: true
+    stats: 
+    actionsInProgress: 
+    functions:
+    - !CombatValidateUnitPart
+      socket: back
+      preset: 
+      tags:
+        ability_airstrike_caller_standalone_cannon_01: true
+      present: true
+  pilotLink: 
+  rangePreviewFromStat:
+    value: 0
+    statKey: wpn_range_max
+    socket: back
+  timelinePreview: 
+dataFactionCheck: 
+dataMovement: 
+dataEquipment:
+  partUsed: true
+  partSocket: back
+dataAI: 
+dataVisualsOnStart:
+  reactionLightsUsed: true
+  fxKey: ''
+dataCustom: 
+functionsTimed: 

@@ -1,0 +1,37 @@
+edits:
+  ac_ability_back_airstrike_name: Call Cannon Strafe
+  ac_ability_back_airstrike_text: A friendly aircraft performs a 12-round cannon strafe along the designated heading. The first point is the center; the second only sets the heading.
+  ac_ability_back_airstrike_mode_targeting_units_header: Select Unit Aim Point
+  ac_ability_back_airstrike_mode_targeting_units_tooltip: In step one, a unit's predicted action-time position becomes the strike center. In step two, it only becomes the heading endpoint. Use target mode to switch to a ground location.
+  ac_ability_back_airstrike_mode_targeting_locations_header: Select Ground Aim Point
+  ac_ability_back_airstrike_mode_targeting_locations_tooltip: In step one, the location becomes the strike center. In step two, it only becomes the heading endpoint. Use target mode to switch to a unit.
+  ac_ability_back_airstrike_ml_01_name: Call Line Missile Run
+  ac_ability_back_airstrike_ml_01_text: A friendly aircraft launches 12 missiles along the heading, forming a long impact strip at roughly six-metre intervals. The first point is the center; the second sets the heading.
+  ac_ability_back_airstrike_ml_01_mode_targeting_units_header: Select Unit Aim Point
+  ac_ability_back_airstrike_ml_01_mode_targeting_units_tooltip: In step one, the unit's predicted position becomes the missile-strip center. In step two it only becomes the heading endpoint. Target mode switches to ground.
+  ac_ability_back_airstrike_ml_01_mode_targeting_locations_header: Select Ground Aim Point
+  ac_ability_back_airstrike_ml_01_mode_targeting_locations_tooltip: In step one, the location becomes the missile-strip center. In step two it only becomes the heading endpoint. Target mode switches to units.
+  ac_ability_back_airstrike_ml_02_name: Call Wide Missile Volley
+  ac_ability_back_airstrike_ml_02_text: A friendly aircraft launches six widely dispersed missiles around the center, suited to covering compact target groups. The first point is the center; the second sets the approach heading.
+  ac_ability_back_airstrike_ml_02_mode_targeting_units_header: Select Unit Aim Point
+  ac_ability_back_airstrike_ml_02_mode_targeting_units_tooltip: In step one, the unit's predicted position becomes the volley center. In step two it only becomes the approach endpoint. Target mode switches to ground.
+  ac_ability_back_airstrike_ml_02_mode_targeting_locations_header: Select Ground Aim Point
+  ac_ability_back_airstrike_ml_02_mode_targeting_locations_tooltip: In step one, the location becomes the volley center. In step two it only becomes the approach endpoint. Target mode switches to units.
+  ac_ability_back_airstrike_ml_hg_01_name: Call High-Altitude Missile Run
+  ac_ability_back_airstrike_ml_hg_01_text: A friendly aircraft follows a high-altitude flight path and launches eight higher-precision missiles in a line. The first point is the center; the second sets the heading.
+  ac_ability_back_airstrike_ml_hg_01_mode_targeting_units_header: Select Unit Aim Point
+  ac_ability_back_airstrike_ml_hg_01_mode_targeting_units_tooltip: In step one, the unit's predicted position becomes the high-altitude missile-strip center. In step two it only becomes the heading endpoint. Target mode switches to ground.
+  ac_ability_back_airstrike_ml_hg_01_mode_targeting_locations_header: Select Ground Aim Point
+  ac_ability_back_airstrike_ml_hg_01_mode_targeting_locations_tooltip: In step one, the location becomes the high-altitude missile-strip center. In step two it only becomes the heading endpoint. Target mode switches to units.
+  ac_ability_back_airstrike_standalone_cannon_01_name: Call Wide Field Barrage
+  ac_ability_back_airstrike_standalone_cannon_01_text: Off-map fire support delivers ten widely spaced cannon rounds along the designated heading without deploying an aircraft. The first point is the barrage-strip center; the second sets the fire-line direction.
+  ac_ability_back_airstrike_standalone_cannon_01_mode_targeting_units_header: Select Unit Aim Point
+  ac_ability_back_airstrike_standalone_cannon_01_mode_targeting_units_tooltip: In step one, the unit's predicted position becomes the barrage center. In step two it only becomes the fire-line endpoint. Target mode switches to ground.
+  ac_ability_back_airstrike_standalone_cannon_01_mode_targeting_locations_header: Select Ground Aim Point
+  ac_ability_back_airstrike_standalone_cannon_01_mode_targeting_locations_tooltip: In step one, the location becomes the barrage center. In step two it only becomes the fire-line endpoint. Target mode switches to units.
+  ac_ability_back_airstrike_standalone_cannon_02_name: Call Tight Field Barrage
+  ac_ability_back_airstrike_standalone_cannon_02_text: Off-map fire support delivers ten tightly grouped cannon rounds along the designated heading without deploying an aircraft. The first point is the barrage-strip center; the second sets the fire-line direction.
+  ac_ability_back_airstrike_standalone_cannon_02_mode_targeting_units_header: Select Unit Aim Point
+  ac_ability_back_airstrike_standalone_cannon_02_mode_targeting_units_tooltip: In step one, the unit's predicted position becomes the tight barrage center. In step two it only becomes the fire-line endpoint. Target mode switches to ground.
+  ac_ability_back_airstrike_standalone_cannon_02_mode_targeting_locations_header: Select Ground Aim Point
+  ac_ability_back_airstrike_standalone_cannon_02_mode_targeting_locations_tooltip: In step one, the location becomes the tight barrage center. In step two it only becomes the fire-line endpoint. Target mode switches to units.

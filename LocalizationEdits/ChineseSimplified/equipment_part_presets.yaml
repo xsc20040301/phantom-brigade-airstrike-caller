@@ -1,0 +1,13 @@
+edits:
+  ac_back_support_airstrike_caller_01__name: AS-C12 机炮扫射呼叫器
+  ac_back_support_airstrike_caller_01__text: 背包式空袭目标指示器。可为友方攻击机提供扫射中心与航向，呼叫一轮 12 发机炮攻击。第一点确定打击中心，第二点确定攻击方向。
+  ac_back_support_airstrike_caller_ml_01__name: AS-M12 线列导弹呼叫器
+  ac_back_support_airstrike_caller_ml_01__text: 背包式空袭目标指示器。可呼叫友方攻击机沿指定航向投射 12 发导弹，形成长线火力覆盖。第一点确定打击中心，第二点确定攻击方向。
+  ac_back_support_airstrike_caller_ml_02__name: AS-M6 广域导弹呼叫器
+  ac_back_support_airstrike_caller_ml_02__text: 背包式空袭目标指示器。可呼叫友方攻击机投射 6 发高散布导弹，覆盖指定区域。第一点确定打击中心，第二点确定攻击方向。
+  ac_back_support_airstrike_caller_ml_hg_01__name: AS-H8 高空导弹呼叫器
+  ac_back_support_airstrike_caller_ml_hg_01__text: 背包式高空空袭目标指示器。可呼叫友方攻击机沿指定航向投射 8 发导弹，形成紧密的线列打击。第一点确定打击中心，第二点确定攻击方向。
+  ac_back_support_airstrike_caller_standalone_cannon_01__name: FS-L10 宽线场外炮击呼叫器
+  ac_back_support_airstrike_caller_standalone_cannon_01__text: 背包式场外火力目标指示器。可沿指定方向呼叫 10 发宽间距炮击，形成长线火力覆盖。第一点确定打击中心，第二点确定攻击方向。
+  ac_back_support_airstrike_caller_standalone_cannon_02__name: FS-C10 密集场外炮击呼叫器
+  ac_back_support_airstrike_caller_standalone_cannon_02__text: 背包式场外火力目标指示器。可呼叫 10 发密集炮击，集中覆盖指定区域。第一点确定打击中心，第二点确定攻击方向。

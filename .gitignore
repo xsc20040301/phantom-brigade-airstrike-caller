@@ -1,0 +1,13 @@
+.vs/
+.vscode/
+.idea/
+bin/
+obj/
+build/
+dist/
+*.log
+*.pdb
+*.suo
+*.user
+*.zip
+
