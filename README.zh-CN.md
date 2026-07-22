@@ -2,7 +2,7 @@
 
 ![封面](workshop_preview.png)
 
-[English](README.md) · [下载](https://github.com/xsc20040301/phantom-brigade-airstrike-caller/releases/latest) · [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3765832330)
+[English](README.md) · [下载](https://github.com/abcdefor/phantom-brigade-airstrike-caller/releases/latest) · [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3765832330)
 
 ## 简介
 
