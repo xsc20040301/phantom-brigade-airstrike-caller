@@ -45,17 +45,17 @@ stats:
     targetSocket: ''
     targetHardpoint: ''
   wpn_concussion:
-    value: 8.25
+    value: 6.6
     targetMode: 0
     targetSocket: ''
     targetHardpoint: ''
   wpn_damage:
-    value: 49.5
+    value: 39.6
     targetMode: 0
     targetSocket: ''
     targetHardpoint: ''
   wpn_impact:
-    value: 71.5
+    value: 57.2
     targetMode: 0
     targetSocket: ''
     targetHardpoint: ''

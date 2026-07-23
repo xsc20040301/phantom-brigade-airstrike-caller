@@ -1,7 +1,7 @@
 priority: 0
 colorHue: 0.08
 id: Codex.AirstrikeCaller
-ver: 0.5.9
+ver: 0.6.0
 url: 
 includesConfigOverrides: true
 includesConfigEdits: false

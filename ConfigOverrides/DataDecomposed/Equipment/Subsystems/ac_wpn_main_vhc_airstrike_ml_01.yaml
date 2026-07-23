@@ -153,9 +153,9 @@ projectile:
     rigidbodyDriftDrag: 3
     rigidbodyAngularDrag: 7
     rigidbodyLift: 0
-    driverSteeringForce: 30
-    driverPitchForce: 30
-    driverAccelerationForce: 130
+    driverSteeringForce: 50
+    driverPitchForce: 50
+    driverAccelerationForce: 300
     driverAccelerationMin: 1
     inputProgressFromTarget: true
     inputTargetHeightScale: 30
